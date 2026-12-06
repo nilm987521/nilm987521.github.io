@@ -1,6 +1,6 @@
 ---
-title: 发布
-description: 版本公告与简洁的升级说明。
+title: 發布
+description: 版本公告與簡潔的升級說明。
 weight: 40
 type: blog
 icon: fa-solid fa-tags

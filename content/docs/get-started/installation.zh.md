@@ -1,12 +1,12 @@
 ---
-title: 安装
-description: 帮助新用户从源码走到可工作的结果。
+title: 安裝
+description: 幫助新使用者從原始碼走到可運作的結果。
 weight: 20
 ---
 
-首先给出最短且受支持的安装路径。
+首先提供最短且受支援的安裝路徑。
 
-## 安装 {#install}
+## 安裝 {#install}
 
 ```bash
 git clone https://github.com/OWNER/PROJECT.git
@@ -14,9 +14,9 @@ cd PROJECT
 ./project start
 ```
 
-## 确认结果 {#confirm}
+## 確認結果 {#confirm}
 
-准确告诉读者成功是什么样子：要打开哪个网址、会看到什么消息，或者哪条命令应当返回零。
+準確告訴讀者成功是什麼樣子：要開啟哪個網址、會看到什麼訊息，或者哪條指令應該回傳零。
 
 > [!IMPORTANT]
-> 发布项目文档前，请替换所有大写占位符。
+> 發布專案文件前，請取代所有大寫佔位符。

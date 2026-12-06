@@ -1,7 +1,7 @@
 ---
-title: 文档
-linkTitle: 文档
-description: 了解项目、完成安装、跟随教程，并查询精确行为。
+title: 文件
+linkTitle: 文件
+description: 了解專案、完成安裝、跟著教學操作，並查詢精確行為。
 type: docs
 icon: fa-solid fa-book
 sidebar_root_for: self
@@ -15,10 +15,10 @@ cascade:
   footer_style: slim
 ---
 
-文档采用经典的四条路径：先了解项目，再让它运行起来，随后通过实践学习，最后查询参考资料。
+文件採用經典的四條路徑：先了解專案，再讓它執行起來，接著透過實作學習，最後查詢參考資料。
 
-- [简介](/docs/introduction/)
+- [簡介](/docs/introduction/)
 - [快速上手](/docs/get-started/)
-- [教程](/docs/tutorial/)
-- [参考](/docs/reference/)
+- [教學](/docs/tutorial/)
+- [參考](/docs/reference/)
 {.cards}

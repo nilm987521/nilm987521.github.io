@@ -1,12 +1,12 @@
 ---
-title: 命令参考
-description: 列出每条命令的用途、语法与退出行为。
+title: 指令參考
+description: 列出每條指令的用途、語法與結束行為。
 weight: 20
 ---
 
 ## `project start` {#start}
 
-启动本地服务。
+啟動本機服務。
 
 ```text
 project start [--config FILE] [--listen ADDRESS]
@@ -14,10 +14,10 @@ project start [--config FILE] [--listen ADDRESS]
 
 ## `project check` {#check}
 
-只校验配置，不启动服务。退出状态 `0` 表示有效；任何非零状态都表示该配置不应部署。
+只驗證設定，不啟動服務。結束狀態 `0` 表示有效；任何非零狀態都表示該設定不應部署。
 
 ```text
 project check [--config FILE]
 ```
 
-请用真实 CLI 帮助输出中的命令替换这些占位内容。
+請用實際 CLI 說明輸出中的指令取代這些佔位內容。

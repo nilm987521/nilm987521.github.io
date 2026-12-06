@@ -1,29 +1,29 @@
 ---
-title: 添加文档页面
-description: 创建页面，把它放入侧栏，并建立链接。
+title: 新增文件頁面
+description: 建立頁面，把它放進側欄，並建立連結。
 weight: 20
 ---
 
-在 OINK 中，内容树就是文档侧栏。新增一个 Markdown 文件，就会新增一个页面。
+在 OINK 中，內容樹就是文件側欄。新增一個 Markdown 檔案，就會新增一個頁面。
 
-## 创建文件 {#create}
+## 建立檔案 {#create}
 
 ```markdown
 ---
 title: 新能力
-description: 这项能力做什么。
+description: 這項能力做什麼。
 weight: 30
 ---
 
-在这里说明这项能力。
+在這裡說明這項能力。
 ```
 
-将它保存为 `content/docs/reference/new-capability.md`。
+將它存成 `content/docs/reference/new-capability.md`。
 
-## 添加翻译 {#translations}
+## 新增翻譯 {#translations}
 
-在旁边创建 `new-capability.zh.md` 与 `new-capability.fr.md`。各语言的显式标题 ID 应当保持一致。
+在旁邊建立 `new-capability.zh.md` 與 `new-capability.fr.md`。各語言的明確標題 ID 應該保持一致。
 
-## 预览 {#preview}
+## 預覽 {#preview}
 
-运行 `hugo server`，打开新页面，再通过语言切换器检查每个译文。
+執行 `hugo server`，開啟新頁面，再透過語言切換器檢查每個譯文。

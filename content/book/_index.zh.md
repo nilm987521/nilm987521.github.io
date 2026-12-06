@@ -1,7 +1,7 @@
 ---
 title: 使用 OINK Starter
-linkTitle: 书籍
-description: 一份从克隆到发布的简短连续指南。
+linkTitle: 書籍
+description: 一份從複製到發布的簡短連續指南。
 type: book
 icon: fa-solid fa-book-open
 book_kind: book
@@ -18,8 +18,8 @@ cascade:
   sidebar_headings: 3
 ---
 
-这本小书介绍模板本身。请先从头到尾阅读一次，再用你的项目真正需要的长篇指南替换它。
+這本小書介紹範本本身。請先從頭到尾讀一次，再用你的專案真正需要的長篇指南取代它。
 
-## 目录 {#contents}
+## 目錄 {#contents}
 
 {{< book-toc depth=2 >}}

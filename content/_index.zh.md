@@ -1,4 +1,4 @@
 ---
 title: Project Name
-description: 你的项目文档、动态与实用指南。
+description: 你的專案文件、動態與實用指南。
 ---

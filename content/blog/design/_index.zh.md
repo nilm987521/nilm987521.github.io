@@ -1,6 +1,6 @@
 ---
-title: 设计
-description: 塑造项目的架构记录与设计决策。
+title: 設計
+description: 形塑專案的架構記錄與設計決策。
 weight: 20
 icon: fa-solid fa-compass-drafting
 menus:

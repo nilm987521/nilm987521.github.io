@@ -1,6 +1,6 @@
 ---
-title: 教程
-description: 通过完成一次小而完整的修改来学习项目。
+title: 教學
+description: 透過完成一次小而完整的修改來學習專案。
 weight: 30
 icon: fa-solid fa-graduation-cap
 menus:
@@ -12,4 +12,4 @@ menus:
       icon: fa-solid fa-graduation-cap
 ---
 
-跟随一个端到端任务，而不是只阅读彼此孤立的知识点。
+跟著一個端到端任務操作，而不是只閱讀彼此孤立的知識點。

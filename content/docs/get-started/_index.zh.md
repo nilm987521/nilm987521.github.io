@@ -1,6 +1,6 @@
 ---
 title: 快速上手
-description: 检查前置条件并完成第一次安装。
+description: 檢查前置條件並完成第一次安裝。
 weight: 20
 icon: fa-solid fa-rocket
 menus:
@@ -12,4 +12,4 @@ menus:
       icon: fa-solid fa-rocket
 ---
 
-从一台干净的机器开始，得到一个可以工作的本地结果。
+從一台乾淨的機器開始，得到一個可以運作的本機結果。

@@ -1,6 +1,6 @@
 ---
-title: 博客
-description: 文章、设计记录与版本公告。
+title: 部落格
+description: 文章、設計記錄與版本公告。
 type: blog
 icon: fa-solid fa-blog
 sidebar_root_for: self
@@ -16,4 +16,4 @@ cascade:
   reading_time: true
 ---
 
-通过文章、设计决策与版本说明了解项目进展。
+透過文章、設計決策與版本說明了解專案進展。

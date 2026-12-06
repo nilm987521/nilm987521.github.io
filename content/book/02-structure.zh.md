@@ -1,28 +1,28 @@
 ---
-title: 理解目录结构
-description: 了解哪些少量文件分别负责配置、内容与部署。
+title: 理解目錄結構
+description: 了解哪些少量檔案分別負責設定、內容與部署。
 book_kind: chapter
 book_number: 2
 weight: 20
 ---
 
-这个模板把每项职责放在一个明显的位置。
+這個範本把每項職責放在一個明顯的位置。
 
-## 目录一览 {#map}
+## 目錄一覽 {#map}
 
 ```text
-hugo.yaml          站点身份、语言与可选集成
-data/home/         每种语言一份精简首页数据
-content/blog/      文章、设计记录与版本发布
-content/docs/      经典四部曲文档树
-content/book/      这份连续教程
-.github/workflows/ GitHub Pages 与 Cloudflare Pages 部署
+hugo.yaml          網站身分、語言與選用整合
+data/home/         每種語言一份精簡首頁資料
+content/blog/      文章、設計記錄與版本發布
+content/docs/      經典四部曲文件樹
+content/book/      這份連續教學
+.github/workflows/ GitHub Pages 與 Cloudflare Pages 部署
 ```
 
-## 导航跟随内容 {#navigation}
+## 導覽跟隨內容 {#navigation}
 
-每个栏目首页 front matter 中的 `menus.main` 创建顶部导航及其下拉菜单。Docs 与 Book 下面的目录树则创建各自侧栏。
+每個欄目首頁 front matter 中的 `menus.main` 會建立頂部導覽及其下拉選單。Docs 與 Book 底下的目錄樹則建立各自的側欄。
 
-## 译文放在一起 {#translations}
+## 譯文放在一起 {#translations}
 
-英文使用 `.md`，中文与法语对页分别使用 `.zh.md` 与 `.fr.md`。把它们并排保存，并使用一致的显式标题 ID。
+英文使用 `.md`，中文與法語對照頁分別使用 `.zh.md` 與 `.fr.md`。把它們並排存放，並使用一致的明確標題 ID。
