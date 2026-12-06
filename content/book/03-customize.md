@@ -10,13 +10,13 @@ Most projects need only content changes and two configuration edits.
 
 ## Change identity once {#identity}
 
-At the top of `hugo.yaml`, replace `Project Name` and `https://example.org/`. The YAML title anchor carries the name into all three languages.
+At the top of `hugo.yaml`, replace `Project Name` and `https://example.org/`. The YAML title anchor carries the name into every language.
 
 Replace `assets/icons/logo.svg` and `static/favicon.svg` only when you have real project artwork.
 
 ## Replace the home page {#home}
 
-Edit `data/home/en.yaml`, `zh.yaml`, and `fr.yaml`. The `sections` list controls order; the named blocks below it provide the copy.
+Edit `data/home/en.yaml` and `zh.yaml`. The `sections` list controls order; the named blocks below it provide the copy.
 
 ## Replace sample content {#content}
 

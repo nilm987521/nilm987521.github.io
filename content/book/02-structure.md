@@ -25,4 +25,4 @@ The `menus.main` front matter on each section root creates the top navigation an
 
 ## Translations stay together {#translations}
 
-English uses `.md`; Chinese and French peers use `.zh.md` and `.fr.md`. Keep the files side by side and use matching explicit heading IDs.
+English uses `.md`; Chinese peers use `.zh.md`. Keep the files side by side and use matching explicit heading IDs.

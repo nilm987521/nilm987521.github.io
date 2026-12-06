@@ -10,13 +10,13 @@ weight: 30
 
 ## 只修改一次身分 {#identity}
 
-在 `hugo.yaml` 頂部取代 `Project Name` 與 `https://example.org/`。YAML 標題錨點會把名稱帶入三種語言。
+在 `hugo.yaml` 頂部取代 `Project Name` 與 `https://example.org/`。YAML 標題錨點會把名稱帶入每種語言。
 
 只有在已有正式專案圖形時，才取代 `assets/icons/logo.svg` 與 `static/favicon.svg`。
 
 ## 取代首頁 {#home}
 
-編輯 `data/home/en.yaml`、`zh.yaml` 與 `fr.yaml`。`sections` 清單控制順序，下面的同名資料區塊提供文案。
+編輯 `data/home/en.yaml` 與 `zh.yaml`。`sections` 清單控制順序，下面的同名資料區塊提供文案。
 
 ## 取代範例內容 {#content}
 

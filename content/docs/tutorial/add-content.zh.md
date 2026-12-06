@@ -22,7 +22,7 @@ weight: 30
 
 ## 新增翻譯 {#translations}
 
-在旁邊建立 `new-capability.zh.md` 與 `new-capability.fr.md`。各語言的明確標題 ID 應該保持一致。
+在旁邊建立 `new-capability.zh.md`。各語言的明確標題 ID 應該保持一致。
 
 ## 預覽 {#preview}
 

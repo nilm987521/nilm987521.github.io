@@ -18,7 +18,7 @@ Create a Direct Upload Pages project, then add `CLOUDFLARE_ACCOUNT_ID` and `CLOU
 
 ## Verify production {#verify-production}
 
-Open `/`, `/zh/`, and `/fr/`; then test one Blog, Docs, and Book route in each language. Confirm search, language switching, dark mode, and a narrow mobile viewport.
+Open `/` and `/zh/`; then test one Blog, Docs, and Book route in each language. Confirm search, language switching, dark mode, and a narrow mobile viewport.
 
 > [!TIP]
 > Run `make build` (or `hugo --cleanDestinationDir --gc --minify --environment production --printPathWarnings`) locally before pushing to catch broken links or template issues early.

@@ -20,7 +20,7 @@ cd oink-starter
 hugo server
 ```
 
-開啟 <http://localhost:1313/>。中文位於 `/zh/`，法語位於 `/fr/`。
+開啟 <http://localhost:1313/>。中文位於 `/zh/`。
 
 ## 確認即時預覽 {#first-proof}
 

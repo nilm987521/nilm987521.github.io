@@ -18,7 +18,7 @@ weight: 40
 
 ## 驗證正式環境網站 {#verify-production}
 
-開啟 `/`、`/zh/` 與 `/fr/`，再分別測試每種語言下的 Blog、Docs 與 Book 路由。確認搜尋、語言切換、深色模式以及窄螢幕行動版版面。
+開啟 `/` 與 `/zh/`，再分別測試每種語言下的 Blog、Docs 與 Book 路由。確認搜尋、語言切換、深色模式以及窄螢幕行動版版面。
 
 > [!TIP]
 > 推送前建議先在本機執行 `make build`（或 `hugo --cleanDestinationDir --gc --minify --environment production --printPathWarnings`），提前排查失效連結或範本問題。

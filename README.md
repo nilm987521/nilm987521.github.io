@@ -1,6 +1,6 @@
 # OINK Starter
 
-A small, production-ready skeleton for open-source project sites built with [OINK](https://oink.pgsty.com/) and Hugo. It ships with English, Simplified Chinese, and French home pages; Blog, Docs, and Book content; and deployment workflows for GitHub Pages and Cloudflare Pages.
+A small, production-ready skeleton for open-source project sites built with [OINK](https://oink.pgsty.com/) and Hugo. It ships with English and Traditional Chinese home pages; Blog, Docs, and Book content; and deployment workflows for GitHub Pages and Cloudflare Pages.
 
 No OINK documentation, analytics account, comment repository, regression suite, or project-specific brand is included. Google Analytics and Giscus stay fully commented until you configure them.
 
@@ -29,10 +29,10 @@ hugo server
 The default site works unchanged. For a real project, start with only these edits:
 
 1. Change `Project Name` and `https://example.org/` at the top of `hugo.yaml`.
-2. Replace the three compact home-page files under `data/home/`.
+2. Replace the two compact home-page files under `data/home/`.
 3. Rewrite or delete the sample pages under `content/`.
 
-The title uses one YAML anchor, so one edit changes all three languages. Navigation lives with each section’s translated `_index` page; renaming a section does not require editing a second menu tree. Replace `assets/icons/logo.svg` and `static/favicon.svg` only when you have real project artwork.
+The title uses one YAML anchor, so one edit changes every language. Navigation lives with each section’s translated `_index` page; renaming a section does not require editing a second menu tree. Replace `assets/icons/logo.svg` and `static/favicon.svg` only when you have real project artwork.
 
 Common optional settings are already organized and commented in `hugo.yaml`: repository links, Giscus, Google Analytics, accent color, typography, image zoom, sharing, and feedback. Uncomment a complete block only when you are ready to operate that integration.
 
@@ -52,18 +52,17 @@ content/
 └── book/              a short tutorial about this starter
 ```
 
-English files end in `.md`; their Chinese and French peers end in `.zh.md` and `.fr.md`. Keep translated files side by side and keep explicit heading IDs aligned.
+English files end in `.md`; their Chinese peers end in `.zh.md`. Keep translated files side by side and keep explicit heading IDs aligned.
 
 ## Language profiles
 
-The root `hugo.yaml` enables English, Chinese, and French. Two copy-ready alternatives are included:
+The root `hugo.yaml` enables English and Traditional Chinese (`zh-TW`). For an English-only site:
 
 ```bash
 cp examples/hugo.single.yaml hugo.yaml     # English only
-cp examples/hugo.bilingual.yaml hugo.yaml  # English + Chinese
 ```
 
-The profiles keep unused languages declared but disabled, so Hugo recognizes their suffixes and safely ignores their content. Restore the three-language configuration from Git before switching profiles again.
+The profile keeps unused languages declared but disabled, so Hugo recognizes their suffixes and safely ignores their content. Restore the bilingual configuration from Git before switching back.
 
 ## Build
 
@@ -103,7 +102,7 @@ Cloudflare Git integration is a separate deployment mode. Use either Git integra
 
 ## Pre-launch checklist
 
-After your deployment workflow succeeds, open `/`, `/zh/`, and `/fr/` and check representative Blog, Docs, and Book pages on both desktop and mobile viewports.
+After your deployment workflow succeeds, open `/` and `/zh/` and check representative Blog, Docs, and Book pages on both desktop and mobile viewports.
 
 ## License
 

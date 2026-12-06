@@ -22,7 +22,7 @@ Save it as `content/docs/reference/new-capability.md`.
 
 ## Add translations {#translations}
 
-Create `new-capability.zh.md` and `new-capability.fr.md` beside it. Keep explicit heading IDs aligned across languages.
+Create `new-capability.zh.md` beside it. Keep explicit heading IDs aligned across languages.
 
 ## Preview {#preview}
 

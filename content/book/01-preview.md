@@ -20,7 +20,7 @@ cd oink-starter
 hugo server
 ```
 
-Open <http://localhost:1313/>. Chinese is under `/zh/`; French is under `/fr/`.
+Open <http://localhost:1313/>. Chinese is under `/zh/`.
 
 ## Verify live reload {#first-proof}
 
